@@ -41,7 +41,7 @@ export default function SelectedWork() {
               Campaigns, brands and the <span className="serif-em">thinking</span> behind them.
             </span>
           }
-          note="Six projects spanning brand strategy, social, partnerships, print design, branding and copy. Open any one for the full case study."
+          note="Seven projects spanning nonprofit marketing, brand strategy, social, partnerships, print design, branding and copy. Open any one for the full case study."
         />
 
         {/* ---- Featured project: full-bleed composition, not a card ---- */}

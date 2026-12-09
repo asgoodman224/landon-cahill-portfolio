@@ -94,12 +94,28 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'samuel-adams',
+    id: 'project-purple',
     index: '01',
+    title: 'Storytelling for Project Purple',
+    category: 'Nonprofit Marketing & Communications',
+    year: '2026',
+    featured: true,
+    blurb: 'Mission-driven storytelling, digital content and campaign development for a nonprofit dedicated to fighting pancreatic cancer.',
+    skills: ['Content Creation', 'Copywriting', 'Public Relations', 'Graphic Design', 'Social Media'],
+    caseStudy: {
+      challenge: 'Communicate the mission of Project Purple while raising awareness of pancreatic cancer and supporting fundraising initiatives.',
+      insight: 'Personal stories can connect audiences to the people behind a nonprofit’s mission.',
+      strategy: 'Combine human-centered storytelling with digital content and promotional materials that communicate the organization’s mission.',
+      execution: 'Developed social media content, wrote patient and athlete stories, supported podcast production and media outreach, and contributed to the annual Holiday Gift Guide through partner research, brand features and promotional design.',
+      results: 'Contributed written and visual content across the organization’s social media, editorial, podcast and holiday campaign channels.',
+    },
+  },
+  {
+    id: 'samuel-adams',
+    index: '02',
     title: 'Rebranding Samuel Adams',
     category: 'Brand Strategy',
     year: '2025',
-    featured: true,
     blurb:
       'A social rebrand and campaign for a heritage beer brand losing its grip on a younger audience.',
     skills: ['Brand Positioning', 'Social Strategy', 'Content Calendar', 'Competitive Analysis'],
@@ -135,7 +151,7 @@ export const projects: Project[] = [
   },
   {
     id: 'tke-social',
-    index: '02',
+    index: '03',
     title: 'Building a Chapter Brand',
     category: 'Social & Content',
     year: '2025 — Now',
@@ -160,7 +176,7 @@ export const projects: Project[] = [
   },
   {
     id: 'philanthropy',
-    index: '03',
+    index: '04',
     title: 'Philanthropy That Converts',
     category: 'Campaign & Partnerships',
     year: '2025 — Now',
@@ -184,7 +200,7 @@ export const projects: Project[] = [
   },
   {
     id: 'visual-identity',
-    index: '04',
+    index: '05',
     title: 'A Personal Identity System',
     category: 'Branding & Logo Design',
     year: '2024 — 2025',
@@ -220,7 +236,7 @@ export const projects: Project[] = [
   },
   {
     id: 'editorial-layout',
-    index: '05',
+    index: '06',
     title: 'Designing the Printed Page',
     category: 'Editorial & Print Design',
     year: '2024 — 2025',
@@ -262,7 +278,7 @@ export const projects: Project[] = [
   },
   {
     id: 'creative-writing',
-    index: '06',
+    index: '07',
     title: 'Award-Winning Narrative',
     category: 'Copy & Storytelling',
     year: '2024 — 2025',
@@ -348,6 +364,20 @@ export type ExperienceItem = {
 };
 
 export const experience: ExperienceItem[] = [
+  {
+    role: 'Marketing Assistant (Intern)',
+    org: 'Project Purple',
+    period: 'Sep 2026 — Dec 2026',
+    kind: 'Experience',
+    location: 'Seymour, CT',
+    points: [
+      'Developed Instagram Reels, carousels, graphics and promotional copy to support awareness and fundraising initiatives.',
+      'Wrote articles highlighting pancreatic cancer patients, survivors and charity athletes.',
+      'Supported podcast production through content editing, episode descriptions and social media assets.',
+      'Researched media outlets and developed media contact lists to support public relations and event promotion.',
+      'Contributed to the annual Holiday Gift Guide through corporate partner research, brand features and promotional design.',
+    ],
+  },
   {
     role: 'Social Media Chair',
     org: 'Tau Kappa Epsilon',
